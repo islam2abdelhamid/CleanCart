@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="CleanCart.Api/CleanCart.Api.csproj" />
+    <Project Path="CleanCart.Application/CleanCart.Application.csproj" />
+    <Project Path="CleanCart.Domain/CleanCart.Domain.csproj" />
+    <Project Path="CleanCart.Infrastructure/CleanCart.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="CleanCart.UnitTests/CleanCart.UnitTests.csproj" />
+</Solution>
