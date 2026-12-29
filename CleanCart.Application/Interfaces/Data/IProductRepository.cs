@@ -1,7 +1,6 @@
-﻿
-using CleanCart.Domain.Entities;
+﻿using CleanCart.Domain.Entities;
 
-namespace CleanCart.Application.Interfaces;
+namespace CleanCart.Application.Interfaces.Data;
 
 public interface IProductRepository
 {

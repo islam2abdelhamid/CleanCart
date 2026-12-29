@@ -11,7 +11,7 @@ public class ShoppingCart(Guid customerId)
     {
         var existingItem = _items.SingleOrDefault(item => item.ProductId == productId);
 
-        if(existingItem is not null)
+        if(existingItem != null)
         {
             existingItem.Quantity++;
         }

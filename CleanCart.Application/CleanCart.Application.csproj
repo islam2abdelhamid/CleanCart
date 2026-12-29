@@ -10,8 +10,4 @@
     <ProjectReference Include="..\CleanCart.Domain\CleanCart.Domain.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="UseCases\" />
-  </ItemGroup>
-
 </Project>
