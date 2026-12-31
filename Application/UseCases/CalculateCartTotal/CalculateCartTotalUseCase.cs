@@ -10,7 +10,7 @@ public class CalculateCartTotalUseCase(IShoppingCartRepository shoppingCartRepos
 
     public async Task<decimal> CalculateCartTotalAsync(CalculateCartTotalInput input)
     {
-        var shoppingCart = await shoppingCartRepository.GetByCustomerIdAsync(input.CustomerId);
+        var shoppingCart = await shoppingCartRepository.GetByUserIdAsync(input.UserId);
 
         var subtotal = CalculateSubtotal(shoppingCart);
         var tax = CalculateTax(subtotal);

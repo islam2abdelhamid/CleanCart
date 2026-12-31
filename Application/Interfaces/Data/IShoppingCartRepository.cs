@@ -4,6 +4,6 @@ namespace CleanCart.Application.Interfaces.Data;
 
 public interface IShoppingCartRepository
 {
-    Task<ShoppingCart?> GetByCustomerIdAsync(Guid customerId);
+    Task<ShoppingCart?> GetByUserIdAsync(Guid userId);
     Task SaveAsync(ShoppingCart shoppingCart);
 }

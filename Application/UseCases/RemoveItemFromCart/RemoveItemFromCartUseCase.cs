@@ -8,7 +8,7 @@ public class RemoveItemFromCartUseCase(IShoppingCartRepository shoppingCartRepos
 {
     public async Task RemoveITemFromCartAsync(RemoveItemFromCartInput input)
     {
-        ShoppingCart? cart = await shoppingCartRepository.GetByCustomerIdAsync(input.UserId);
+        ShoppingCart? cart = await shoppingCartRepository.GetByUserIdAsync(input.UserId);
 
         if (cart != null)
         {

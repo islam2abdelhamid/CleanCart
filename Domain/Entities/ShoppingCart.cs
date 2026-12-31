@@ -1,8 +1,8 @@
 ﻿namespace CleanCart.Domain.Entities;
-public class ShoppingCart(Guid customerId)
+public class ShoppingCart(Guid userId)
 {
     public Guid Id { get; set; } = Guid.NewGuid();
-    public Guid CustomerId { get; set; } = customerId;
+    public Guid UserId { get; set; } = userId;
     public IReadOnlyCollection<ShoppingCartItem> Items => _items.AsReadOnly();
     private readonly List<ShoppingCartItem> _items = new();
 
