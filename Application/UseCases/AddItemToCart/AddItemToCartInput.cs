@@ -1,4 +1,4 @@
-﻿namespace CleanCart.Application.UseCases;
+﻿namespace CleanCart.Application.UseCases.AddItemToCart;
 public class AddItemToCartInput(Guid customerId, Guid productId, int quantity)
 {
     public Guid CustomerId { get; } = customerId;

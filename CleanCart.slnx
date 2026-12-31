@@ -1,10 +1,10 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="CleanCart.Api/CleanCart.Api.csproj" />
-    <Project Path="CleanCart.Application/CleanCart.Application.csproj" />
-    <Project Path="CleanCart.Domain/CleanCart.Domain.csproj" />
-    <Project Path="CleanCart.Infrastructure/CleanCart.Infrastructure.csproj" />
-    <Project Path="Common/CleanCart.Common.csproj" Id="bc8f14f1-f5bd-4d81-b9d0-13c25ccb9e87" />
+    <Project Path="Api/Api.csproj" />
+    <Project Path="Application/Application.csproj" />
+    <Project Path="Domain/Domain.csproj" />
+    <Project Path="Infrastructure/Infrastructure.csproj" />
+    <Project Path="Common/Common.csproj" Id="bc8f14f1-f5bd-4d81-b9d0-13c25ccb9e87" />
   </Folder>
-  <Project Path="CleanCart.UnitTests/CleanCart.UnitTests.csproj" />
+  <Project Path="UnitTests/UnitTests.csproj" />
 </Solution>

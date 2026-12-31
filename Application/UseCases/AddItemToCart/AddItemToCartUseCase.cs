@@ -1,5 +1,7 @@
-﻿using CleanCart.Application.UseCases;
-namespace CleanCart.Application.Interfaces.UseCases;
+﻿
+using CleanCart.Application.Interfaces.UseCases;
+
+namespace CleanCart.Application.UseCases.AddItemToCart;
 
 public class AddItemToCartUseCase : IAddItemToCartUseCase
 {

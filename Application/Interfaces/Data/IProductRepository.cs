@@ -5,5 +5,5 @@ namespace CleanCart.Application.Interfaces.Data;
 public interface IProductRepository
 {
     Task<Product?> GetProductAsync(Guid id);
-    Task UpdateProductAsnc(Guid id);
+    Task UpdateProductAsync(Guid id);
 }

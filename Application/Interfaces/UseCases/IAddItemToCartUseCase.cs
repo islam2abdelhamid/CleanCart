@@ -1,4 +1,5 @@
-﻿using CleanCart.Application.UseCases;
+﻿using CleanCart.Application.UseCases.AddItemToCart;
+
 namespace CleanCart.Application.Interfaces.UseCases;
 
 public interface IAddItemToCartUseCase

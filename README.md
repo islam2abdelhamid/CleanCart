@@ -26,11 +26,11 @@ domain.
 
 ``` text
 CleanCart/
-├── CleanCart.Api/             # HTTP entry point and composition root
-├── CleanCart.Application/     # Use cases and application abstractions
-├── CleanCart.Domain/          # Domain entities and business rules
-├── CleanCart.Infrastructure/  # Persistence and external implementation details
-├── CleanCart.UnitTests/       # Automated tests
+├── Api/                       # HTTP entry point and composition root
+├── Application/               # Use cases and application abstractions
+├── Domain/                    # Domain entities and business rules
+├── Infrastructure/            # Persistence and external implementation details
+├── UnitTests/                 # Automated tests
 ├── Common/                    # Currently a placeholder; keep only if shared code is needed
 └── CleanCart.slnx
 ```
@@ -40,21 +40,21 @@ CleanCart/
   -----------------------------------------------------------------------
   Project                             Responsibility
   ----------------------------------- -----------------------------------
-  `CleanCart.Domain`                  Core domain model and business
+  `Domain`                            Core domain model and business
                                       invariants.
 
-  `CleanCart.Application`             Use-case contracts, application
+  `Application`                       Use-case contracts, application
                                       workflows, and abstractions
                                       required by those workflows.
 
-  `CleanCart.Infrastructure`          Implementations of persistence and
+  `Infrastructure`                    Implementations of persistence and
                                       other technical concerns.
 
-  `CleanCart.Api`                     HTTP endpoints, request/response
+  `Api`                               HTTP endpoints, request/response
                                       handling, dependency injection, and
                                       application startup.
 
-  `CleanCart.UnitTests`               Tests for domain behavior and
+  `UnitTests`                         Tests for domain behavior and
                                       application logic.
   -----------------------------------------------------------------------
 
@@ -124,7 +124,7 @@ dotnet build CleanCart.slnx
 ### Run the API
 
 ``` bash
-dotnet run --project CleanCart.Api
+dotnet run --project Api
 ```
 
 The API project currently uses the ASP.NET Core OpenAPI endpoint in
