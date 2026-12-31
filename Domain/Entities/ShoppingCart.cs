@@ -13,7 +13,7 @@ public class ShoppingCart(Guid customerId)
 
         if (existingItem != null)
         {
-            existingItem.Quantity++;
+            existingItem.Quantity += quantity;
         }
 
         else
